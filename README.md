@@ -50,5 +50,4 @@ docker compose up --build
 ## Important
 
 The quick activity feature currently accepts typed sentences.
-It does not yet provide live microphone speech recognition.
 The machine learning prediction is experimental.
